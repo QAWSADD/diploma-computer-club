@@ -35,11 +35,13 @@ GitHub: [QAWSADD](https://github.com/QAWSADD)
 
 ### 1. Use Case
 
-Кейін қосылады: `docs/diagrams/01-usecase.drawio` және `01-usecase.png`.
+![Use Case](diagrams/01-usecase.png)
+[Өңделетін файл](diagrams/01-usecase.drawio)
 
 ### 2. Class
 
-Кейін қосылады: `docs/diagrams/02-class.drawio` және `02-class.png`.
+![Class](diagrams/02-class.png)
+[Өңделетін файл](diagrams/02-class.drawio)
 
 ### 3. Activity: Компьютерді брондау
 
@@ -47,9 +49,9 @@ GitHub: [QAWSADD](https://github.com/QAWSADD)
 
 **Алғышарт:** клиент тіркелгісімен кірген; компьютерлер мен тарифтер жүйеге енгізілген. Жүйеге кіру бұл диаграмманың бөлігі емес.
 
-![Activity: Компьютерді брондау](docs/diagrams/03-activity.png)
+![Activity: Компьютерді брондау](diagrams/03-activity.png)
 
-[Өңделетін draw.io файлы](docs/diagrams/03-activity.drawio) · [PNG суреті](docs/diagrams/03-activity.png)
+[Өңделетін draw.io файлы](diagrams/03-activity.drawio) · [PNG суреті](diagrams/03-activity.png)
 
 Диаграммада екі жауапкершілік жолы бар: **Клиент** және **Брондау жүйесі**. Онда бастау мен аяқтау белгілері, **10 әрекет**, шешім ромбы және `[иә]` / `[жоқ]` шарттары көрсетілген. Сол жақтағы кіші ромб бастапқы және қайталанатын жолдарды біріктіреді.
 
@@ -61,9 +63,9 @@ GitHub: [QAWSADD](https://github.com/QAWSADD)
 
 **Прецедент:** 3-жұмыстағыдай клиенттің компьютерді белгілі бір уақытқа брондауы. Клиент жүйеге алдын ала кірген.
 
-![Sequence: Компьютерді брондау](docs/diagrams/04-sequence.png)
+![Sequence: Компьютерді брондау](diagrams/04-sequence.png)
 
-[Өңделетін draw.io файлы](docs/diagrams/04-sequence.drawio) · [PNG суреті](docs/diagrams/04-sequence.png)
+[Өңделетін draw.io файлы](diagrams/04-sequence.drawio) · [PNG суреті](diagrams/04-sequence.png)
 
 Диаграмманың сол жағында **Клиент** акторы, одан кейін төрт объект орналасқан:
 

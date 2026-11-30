@@ -1,0 +1,118 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram name="01-usecase" id="01-usecase">
+    <mxGraphModel page="1" pageWidth="1500" pageHeight="1000" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="text-1" value="Use Case: Компьютерді брондау" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=30;fontStyle=1;fontColor=#183249;align=left;verticalAlign=middle;">
+          <mxGeometry x="40" y="22" width="1420" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="text-2" value="Ауесқан Қайыржан | ВТПО-24-1б | Компьютерлік клуб" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=20;fontStyle=0;fontColor=#63778A;align=left;verticalAlign=middle;">
+          <mxGeometry x="40" y="80" width="1420" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="boundary" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#F7F9FB;strokeColor=#68859A;strokeWidth=2;">
+          <mxGeometry x="370" y="160" width="750" height="770" as="geometry" />
+        </mxCell>
+        <mxCell id="text-3" value="" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=20;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="380" y="168" width="730" height="754" as="geometry" />
+        </mxCell>
+        <mxCell id="text-4" value="Компьютерлік клуб жүйесі" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=22;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="410" y="170" width="670" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="client" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#DDF1EB;strokeColor=#68859A;strokeWidth=2;">
+          <mxGeometry x="45" y="280" width="240" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="text-5" value="Клиент" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=20;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="55" y="288" width="220" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="admin" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#DDF1EB;strokeColor=#68859A;strokeWidth=2;">
+          <mxGeometry x="1210" y="600" width="240" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="text-6" value="Әкімші" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=20;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="1220" y="608" width="220" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="free" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#68859A;strokeWidth=2;ellipse;">
+          <mxGeometry x="450" y="220" width="580" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="text-7" value="Бос компьютерлерді көру" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=20;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="460" y="228" width="560" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="book" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#68859A;strokeWidth=2;ellipse;">
+          <mxGeometry x="450" y="370" width="580" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="text-8" value="Компьютерді брондау" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=20;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="460" y="378" width="560" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="mine" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#68859A;strokeWidth=2;ellipse;">
+          <mxGeometry x="450" y="520" width="580" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="text-9" value="Өз брондауларын көру" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=20;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="460" y="528" width="560" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="cancel" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#68859A;strokeWidth=2;ellipse;">
+          <mxGeometry x="450" y="670" width="580" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="text-10" value="Өз брондауын жою" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=20;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="460" y="678" width="560" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="manage" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#68859A;strokeWidth=2;ellipse;">
+          <mxGeometry x="450" y="820" width="580" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="text-11" value="Компьютер, тариф, кестені басқару" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=20;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="460" y="828" width="560" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="client-0" edge="1" parent="1" style="html=0;rounded=0;strokeColor=#183249;strokeWidth=2;startArrow=none;endArrow=none;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="285" y="325" as="sourcePoint" />
+            <mxPoint x="450" y="270" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="330" y="325" />
+              <mxPoint x="330" y="270" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="client-1" edge="1" parent="1" style="html=0;rounded=0;strokeColor=#183249;strokeWidth=2;startArrow=none;endArrow=none;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="285" y="325" as="sourcePoint" />
+            <mxPoint x="450" y="420" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="330" y="325" />
+              <mxPoint x="330" y="420" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="client-2" edge="1" parent="1" style="html=0;rounded=0;strokeColor=#183249;strokeWidth=2;startArrow=none;endArrow=none;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="285" y="325" as="sourcePoint" />
+            <mxPoint x="450" y="570" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="330" y="325" />
+              <mxPoint x="330" y="570" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="client-3" edge="1" parent="1" style="html=0;rounded=0;strokeColor=#183249;strokeWidth=2;startArrow=none;endArrow=none;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="285" y="325" as="sourcePoint" />
+            <mxPoint x="450" y="720" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="330" y="325" />
+              <mxPoint x="330" y="720" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="admin-manage" edge="1" parent="1" style="html=0;rounded=0;strokeColor=#183249;strokeWidth=2;startArrow=none;endArrow=none;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1210" y="645" as="sourcePoint" />
+            <mxPoint x="1030" y="865" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1160" y="645" />
+              <mxPoint x="1160" y="865" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

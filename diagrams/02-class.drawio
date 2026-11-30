@@ -1,0 +1,176 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram name="02-class" id="02-class">
+    <mxGraphModel page="1" pageWidth="1900" pageHeight="1480" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="text-1" value="Class: Домен моделі" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=30;fontStyle=1;fontColor=#183249;align=left;verticalAlign=middle;">
+          <mxGeometry x="40" y="22" width="1820" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="text-2" value="Ауесқан Қайыржан | ВТПО-24-1б | Компьютерлік клуб" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=20;fontStyle=0;fontColor=#63778A;align=left;verticalAlign=middle;">
+          <mxGeometry x="40" y="80" width="1820" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="Role" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#E4EFFD;strokeColor=#68859A;strokeWidth=2;">
+          <mxGeometry x="60" y="180" width="400" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="text-3" value="Role" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=22;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="70" y="192" width="380" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="text-4" value="id: int&#10;name: str" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#183249;align=left;verticalAlign=middle;">
+          <mxGeometry x="74" y="235" width="372" height="265" as="geometry" />
+        </mxCell>
+        <mxCell id="UserRole" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#E4EFFD;strokeColor=#68859A;strokeWidth=2;">
+          <mxGeometry x="650" y="180" width="400" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="text-5" value="UserRole" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=22;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="660" y="192" width="380" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="text-6" value="userId: int&#10;roleId: int" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#183249;align=left;verticalAlign=middle;">
+          <mxGeometry x="664" y="235" width="372" height="265" as="geometry" />
+        </mxCell>
+        <mxCell id="User" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#E4EFFD;strokeColor=#68859A;strokeWidth=2;">
+          <mxGeometry x="1240" y="180" width="400" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="text-7" value="User" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=22;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="1250" y="192" width="380" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="text-8" value="id: int&#10;fullName: str&#10;email: str&#10;passwordHash: str&#10;createdAt: datetime" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#183249;align=left;verticalAlign=middle;">
+          <mxGeometry x="1254" y="235" width="372" height="265" as="geometry" />
+        </mxCell>
+        <mxCell id="Hall" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#E4EFFD;strokeColor=#68859A;strokeWidth=2;">
+          <mxGeometry x="60" y="580" width="400" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="text-9" value="Hall" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=22;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="70" y="592" width="380" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="text-10" value="id: int&#10;name: str&#10;floor: int" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#183249;align=left;verticalAlign=middle;">
+          <mxGeometry x="74" y="635" width="372" height="265" as="geometry" />
+        </mxCell>
+        <mxCell id="Computer" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#E4EFFD;strokeColor=#68859A;strokeWidth=2;">
+          <mxGeometry x="650" y="580" width="400" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="text-11" value="Computer" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=22;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="660" y="592" width="380" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="text-12" value="id: int&#10;code: str&#10;hallId: int&#10;tariffId: int&#10;isActive: bool&#10;+ getRate(): int" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#183249;align=left;verticalAlign=middle;">
+          <mxGeometry x="664" y="635" width="372" height="265" as="geometry" />
+        </mxCell>
+        <mxCell id="Tariff" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#E4EFFD;strokeColor=#68859A;strokeWidth=2;">
+          <mxGeometry x="1240" y="580" width="400" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="text-13" value="Tariff" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=22;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="1250" y="592" width="380" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="text-14" value="id: int&#10;name: str&#10;ratePerMinute: int" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#183249;align=left;verticalAlign=middle;">
+          <mxGeometry x="1254" y="635" width="372" height="265" as="geometry" />
+        </mxCell>
+        <mxCell id="Payment" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#E4EFFD;strokeColor=#68859A;strokeWidth=2;">
+          <mxGeometry x="60" y="980" width="400" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="text-15" value="Payment" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=22;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="70" y="992" width="380" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="text-16" value="id: int&#10;bookingId: int&#10;amountKzt: int&#10;status: str&#10;providerRef: str" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#183249;align=left;verticalAlign=middle;">
+          <mxGeometry x="74" y="1035" width="372" height="265" as="geometry" />
+        </mxCell>
+        <mxCell id="Booking" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#E4EFFD;strokeColor=#68859A;strokeWidth=2;">
+          <mxGeometry x="650" y="980" width="400" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="text-17" value="Booking" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=22;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="660" y="992" width="380" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="text-18" value="id: int&#10;userId: int&#10;computerId: int&#10;startsAt: datetime&#10;durationMinutes: int&#10;totalKzt: int&#10;status: str&#10;createdAt: datetime" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#183249;align=left;verticalAlign=middle;">
+          <mxGeometry x="664" y="1035" width="372" height="265" as="geometry" />
+        </mxCell>
+        <mxCell id="Notification" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#E4EFFD;strokeColor=#68859A;strokeWidth=2;">
+          <mxGeometry x="1240" y="980" width="400" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="text-19" value="Notification" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=22;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="1250" y="992" width="380" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="text-20" value="id: int&#10;bookingId: int&#10;channel: str&#10;message: str&#10;status: str" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#183249;align=left;verticalAlign=middle;">
+          <mxGeometry x="1254" y="1035" width="372" height="265" as="geometry" />
+        </mxCell>
+        <mxCell id="r-u" edge="1" parent="1" style="html=0;rounded=0;strokeColor=#183249;strokeWidth=2;startArrow=none;endArrow=none;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="320" as="sourcePoint" />
+            <mxPoint x="650" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="text-21" value="1 : *" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#183249;align=center;verticalAlign=middle;fillColor=#FFFFFF;">
+          <mxGeometry x="485" y="280" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="u-ur" edge="1" parent="1" style="html=0;rounded=0;strokeColor=#183249;strokeWidth=2;startArrow=none;endArrow=none;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1240" y="320" as="sourcePoint" />
+            <mxPoint x="1050" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="text-22" value="1 : *" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#183249;align=center;verticalAlign=middle;fillColor=#FFFFFF;">
+          <mxGeometry x="1070" y="280" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="h-pc" edge="1" parent="1" style="html=0;rounded=0;strokeColor=#183249;strokeWidth=2;startArrow=none;endArrow=none;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="720" as="sourcePoint" />
+            <mxPoint x="650" y="720" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="text-23" value="1 : *" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#183249;align=center;verticalAlign=middle;fillColor=#FFFFFF;">
+          <mxGeometry x="485" y="680" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t-pc" edge="1" parent="1" style="html=0;rounded=0;strokeColor=#183249;strokeWidth=2;startArrow=none;endArrow=none;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1240" y="720" as="sourcePoint" />
+            <mxPoint x="1050" y="720" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="text-24" value="1 : *" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#183249;align=center;verticalAlign=middle;fillColor=#FFFFFF;">
+          <mxGeometry x="1070" y="680" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="pc-b" edge="1" parent="1" style="html=0;rounded=0;strokeColor=#183249;strokeWidth=2;startArrow=none;endArrow=none;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="850" y="910" as="sourcePoint" />
+            <mxPoint x="850" y="980" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="text-25" value="1 : *" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#183249;align=center;verticalAlign=middle;fillColor=#FFFFFF;">
+          <mxGeometry x="900" y="930" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="b-p" edge="1" parent="1" style="html=0;rounded=0;strokeColor=#183249;strokeWidth=2;startArrow=none;endArrow=none;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="1120" as="sourcePoint" />
+            <mxPoint x="460" y="1120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="text-26" value="1 : 0..1" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#183249;align=center;verticalAlign=middle;fillColor=#FFFFFF;">
+          <mxGeometry x="475" y="1080" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="b-n" edge="1" parent="1" style="html=0;rounded=0;strokeColor=#183249;strokeWidth=2;startArrow=none;endArrow=none;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1050" y="1120" as="sourcePoint" />
+            <mxPoint x="1240" y="1120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="text-27" value="1 : *" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#183249;align=center;verticalAlign=middle;fillColor=#FFFFFF;">
+          <mxGeometry x="1070" y="1080" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="u-b" edge="1" parent="1" style="html=0;rounded=0;strokeColor=#183249;strokeWidth=2;startArrow=none;endArrow=none;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1440" y="510" as="sourcePoint" />
+            <mxPoint x="850" y="980" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1440" y="545" />
+              <mxPoint x="1130" y="545" />
+              <mxPoint x="1130" y="945" />
+              <mxPoint x="850" y="945" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="text-28" value="User 1 : * Booking" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#183249;align=center;verticalAlign=middle;fillColor=#FFFFFF;">
+          <mxGeometry x="1150" y="525" width="300" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
