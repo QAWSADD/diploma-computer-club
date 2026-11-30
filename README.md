@@ -99,23 +99,56 @@ GitHub: [QAWSADD](https://github.com/QAWSADD)
 
 `createIfAvailable(...)` бос орынды тексеру мен сақтауды **бір транзакцияда** орындайды: жүйені іске асырғанда бір компьютерге уақыттары қабаттасатын белсенді брондауларға жол берілмейді. Бұл - болашақ әдістің жобалық келісімі; қолданба коды әлі жазылған жоқ.
 
+### 5. ER диаграммасы
+
+![ER](diagrams/05-er.png)
+
+[Өңделетін ER](diagrams/05-er.drawio) · [Схема және тест деректері](db/schema.sql) · [6 SQL сұрауы](db/queries.sql)
+
+**9 кесте**, PK/FK, 1:N және 1:0..1 байланыстары, `user_roles` арқылы M:N. Әр кестеде кемінде 5 тест жолы бар. Бос орынға қабаттасатын брондаулар INSERT/UPDATE триггерлерімен тоқтатылады.
+
+[3NF, байланыстар және іске қосу нұсқаулығы](docs/database.md)
+
+```console
+python db/run_demo.py
+python db/run_demo.py --query 1
+python db/run_demo.py --database diploma.db
+python db/check_database.py
+```
+
+Демо деректер толық ойдан шығарылған. Скрипт жаңа база жасайды; бұрынғы файлды қайта жазбайды.
+
+### 6. Архитектура (C4)
+
+![C4 Context](diagrams/05-c4-context.png)
+
+[Өңделетін Context](diagrams/05-c4-context.drawio)
+
+![C4 Container](diagrams/05-c4-container.png)
+
+[Өңделетін Container](diagrams/05-c4-container.drawio)
+
+Context-де клиент, әкімші, клуб жүйесі және сыртқы email провайдері көрсетілген. Container-де **React Web App**, **Python/FastAPI API** және **SQLite Database** бар; көрсеткілерде HTTPS/JSON, SQL/sqlite3, SMTP/TLS протоколдары жазылған. Бұл болашақ қосымшаның архитектурасы; осы жұмыста SQL орындалады, толық сервер жасалған жоқ.
+
 ## Репозиторий құрылымы
 
 ```text
 diploma-computer-club/
 ├── README.md
+├── diagrams/          # 01-04 UML; 05 ER және C4 (.drawio + .png)
+├── db/
+│   ├── schema.sql
+│   ├── queries.sql
+│   ├── run_demo.py
+│   └── check_database.py
 ├── docs/
-│   └── diagrams/
-│       ├── 03-activity.drawio
-│       ├── 03-activity.png
-│       ├── 04-sequence.drawio
-│       └── 04-sequence.png
-└── src/
+│   └── database.md
+└── src/               # Болашақ қолданба
 ```
 
 ## Жұмыс күйі
 
-- Репозиторий құрылымы мен жоба сипаттамасы дайын.
-- **3-жұмыс:** Activity диаграммасы `.drawio` және `.png` форматтарында дайын.
-- Use Case және Class бөлімдеріне орын қалдырылды.
-- **4-жұмыс:** Sequence диаграммасы `.drawio` және `.png` форматтарында дайын; жеке коммитпен қосылған.
+- Use Case және Class домен моделі қосылды.
+- 3-жұмыс: Activity; 4-жұмыс: Sequence дайын.
+- 5-жұмыс: SQLite, 6 SQL сұрауы, ER, C4 Context және Container дайын.
+- 6-жұмыс материалдары дайындалуда.
