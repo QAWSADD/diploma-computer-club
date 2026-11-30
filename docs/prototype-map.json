@@ -1,0 +1,113 @@
+{
+  "fileUrl": "https://www.figma.com/design/tHBdLmPf6BU9WPiFYyXCIE",
+  "screens": [
+    {
+      "id": "2:207",
+      "name": "01-login",
+      "width": 1000,
+      "height": 1000
+    },
+    {
+      "id": "2:233",
+      "name": "02-time",
+      "width": 1000,
+      "height": 1000
+    },
+    {
+      "id": "2:265",
+      "name": "03-computers",
+      "width": 1000,
+      "height": 1000
+    },
+    {
+      "id": "2:290",
+      "name": "04-computer-details",
+      "width": 1000,
+      "height": 1000
+    },
+    {
+      "id": "2:312",
+      "name": "05-review",
+      "width": 1000,
+      "height": 1000
+    },
+    {
+      "id": "2:348",
+      "name": "06-success",
+      "width": 1000,
+      "height": 1000
+    },
+    {
+      "id": "2:368",
+      "name": "07-conflict",
+      "width": 1000,
+      "height": 1000
+    },
+    {
+      "id": "2:384",
+      "name": "08-my-bookings",
+      "width": 1000,
+      "height": 1000
+    }
+  ],
+  "designSystemId": "2:401",
+  "links": [
+    {
+      "control": "2:227",
+      "to": "2:233"
+    },
+    {
+      "control": "2:259",
+      "to": "2:265"
+    },
+    {
+      "control": "2:277",
+      "to": "2:290"
+    },
+    {
+      "control": "2:285",
+      "to": "2:233"
+    },
+    {
+      "control": "2:303",
+      "to": "2:312"
+    },
+    {
+      "control": "2:307",
+      "to": "2:265"
+    },
+    {
+      "control": "2:333",
+      "to": "2:348"
+    },
+    {
+      "control": "2:343",
+      "to": "2:368"
+    },
+    {
+      "control": "2:337",
+      "to": "2:233"
+    },
+    {
+      "control": "2:362",
+      "to": "2:384"
+    },
+    {
+      "control": "2:378",
+      "to": "2:233"
+    },
+    {
+      "control": "2:396",
+      "to": "2:233"
+    }
+  ],
+  "descendantCounts": {
+    "INSTANCE": 32,
+    "TEXT": 100,
+    "FRAME": 16
+  },
+  "imageFilledNodes": 0,
+  "fontFamilies": [
+    "Inter"
+  ]
+}

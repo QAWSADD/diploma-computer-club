@@ -1,0 +1,10 @@
+https://www.figma.com/design/tHBdLmPf6BU9WPiFYyXCIE
+
+Prototype:
+https://www.figma.com/proto/tHBdLmPf6BU9WPiFYyXCIE?node-id=2-207&starting-point-node-id=2%3A207
+
+Автор: Ауесқан Қайыржан, ВТПО-24-1б.
+Сценарий: компьютерлік клубта компьютерді брондау.
+8 экран, 12 батырма байланысы; сәтті брондау және conflict тармағы.
+Дизайн жүйесі осы файлда: 00-design-system; компоненттер мен айнымалылар бар.
+Прототип Figma-ға кірмей ашылады. Негізгі және қақтығыс жолдары браузерде тексерілді.

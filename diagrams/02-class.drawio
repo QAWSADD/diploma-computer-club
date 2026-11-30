@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
 <mxfile host="app.diagrams.net" type="device">
   <diagram name="02-class" id="02-class">
-    <mxGraphModel page="1" pageWidth="1900" pageHeight="1480" grid="1" gridSize="10">
+    <mxGraphModel page="1" pageWidth="1900" pageHeight="1840" grid="1" gridSize="10">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="text-1" value="Class: Домен моделі" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=30;fontStyle=1;fontColor=#183249;align=left;verticalAlign=middle;">
+        <mxCell id="text-1" value="Class: Домен моделі және Strategy" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=30;fontStyle=1;fontColor=#183249;align=left;verticalAlign=middle;">
           <mxGeometry x="40" y="22" width="1820" height="50" as="geometry" />
         </mxCell>
         <mxCell id="text-2" value="Ауесқан Қайыржан | ВТПО-24-1б | Компьютерлік клуб" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=20;fontStyle=0;fontColor=#63778A;align=left;verticalAlign=middle;">
@@ -157,18 +157,79 @@
         </mxCell>
         <mxCell id="u-b" edge="1" parent="1" style="html=0;rounded=0;strokeColor=#183249;strokeWidth=2;startArrow=none;endArrow=none;endFill=1;">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="1440" y="510" as="sourcePoint" />
-            <mxPoint x="850" y="980" as="targetPoint" />
+            <mxPoint x="1640" y="440" as="sourcePoint" />
+            <mxPoint x="1050" y="1250" as="targetPoint" />
             <Array as="points">
-              <mxPoint x="1440" y="545" />
-              <mxPoint x="1130" y="545" />
-              <mxPoint x="1130" y="945" />
-              <mxPoint x="850" y="945" />
+              <mxPoint x="1800" y="440" />
+              <mxPoint x="1800" y="1330" />
+              <mxPoint x="1100" y="1330" />
+              <mxPoint x="1100" y="1250" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="text-28" value="User 1 : * Booking" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#183249;align=center;verticalAlign=middle;fillColor=#FFFFFF;">
-          <mxGeometry x="1150" y="525" width="300" height="30" as="geometry" />
+        <mxCell id="text-28" value="User → Booking&#10;1 : *" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#183249;align=center;verticalAlign=middle;fillColor=#FFFFFF;">
+          <mxGeometry x="1670" y="770" width="210" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="service" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#DDF1EB;strokeColor=#68859A;strokeWidth=2;">
+          <mxGeometry x="60" y="1400" width="430" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="text-29" value="BookingService" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=22;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="70" y="1412" width="410" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="text-30" value="pricing: PricingStrategy&#10;+ calculatePrice(rate, minutes): int" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#183249;align=left;verticalAlign=middle;">
+          <mxGeometry x="74" y="1455" width="402" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="interface" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#DDF1EB;strokeColor=#68859A;strokeWidth=2;">
+          <mxGeometry x="660" y="1400" width="500" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="text-31" value="&lt;&lt;interface&gt;&gt; PricingStrategy" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=22;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="670" y="1412" width="480" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="text-32" value="+ calculate(rate, minutes): int" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#183249;align=left;verticalAlign=middle;">
+          <mxGeometry x="674" y="1455" width="472" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="standard" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#E4EFFD;strokeColor=#68859A;strokeWidth=2;">
+          <mxGeometry x="1310" y="1360" width="510" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="text-33" value="StandardPricing" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=22;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="1320" y="1372" width="490" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="text-34" value="+ calculate(rate, minutes): int" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#183249;align=left;verticalAlign=middle;">
+          <mxGeometry x="1324" y="1415" width="482" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="discount" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#E4EFFD;strokeColor=#68859A;strokeWidth=2;">
+          <mxGeometry x="1310" y="1600" width="510" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="text-35" value="DiscountPricing" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=22;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="1320" y="1612" width="490" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="text-36" value="discountPercent: int&#10;+ calculate(rate, minutes): int" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#183249;align=left;verticalAlign=middle;">
+          <mxGeometry x="1324" y="1655" width="482" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="service-pricing" edge="1" parent="1" style="html=0;rounded=0;strokeColor=#183249;strokeWidth=2;startArrow=none;endArrow=open;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="490" y="1500" as="sourcePoint" />
+            <mxPoint x="660" y="1500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="text-37" value="қолданады" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#183249;align=center;verticalAlign=middle;fillColor=#FFFFFF;">
+          <mxGeometry x="505" y="1455" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="standard-is" edge="1" parent="1" style="html=0;rounded=0;strokeColor=#183249;strokeWidth=2;startArrow=none;endArrow=blockOpen;endFill=1;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1310" y="1440" as="sourcePoint" />
+            <mxPoint x="1160" y="1440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="discount-is" edge="1" parent="1" style="html=0;rounded=0;strokeColor=#183249;strokeWidth=2;startArrow=none;endArrow=blockOpen;endFill=1;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1310" y="1680" as="sourcePoint" />
+            <mxPoint x="1160" y="1540" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1220" y="1680" />
+              <mxPoint x="1220" y="1540" />
+            </Array>
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
