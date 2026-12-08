@@ -1,13 +1,18 @@
--- Q1. Прецедент: 07.12.2026 18:00-19:00 аралығына бос компьютер таңдау.
+-- Q1. Прецедент: басталу уақыты мен ұзақтығы бойынша бос компьютер таңдау.
+-- Параметрлер берілмесе, 07.12.2026 18:00-19:00 аралығы қолданылады.
+WITH slot(starts_at, duration_minutes) AS (
+    VALUES (COALESCE(:starts_at, '2026-12-07 18:00:00'), COALESCE(:duration_minutes, 60))
+)
 SELECT c.id, c.code, h.name AS hall, t.rate_per_minute,
-       t.rate_per_minute * 60 AS total_kzt
+       t.rate_per_minute * slot.duration_minutes AS total_kzt
 FROM computers c
 JOIN halls h ON h.id=c.hall_id
 JOIN tariffs t ON t.id=c.tariff_id
+CROSS JOIN slot
 WHERE c.is_active=1 AND NOT EXISTS (
     SELECT 1 FROM bookings b WHERE b.computer_id=c.id AND b.status='confirmed'
-      AND b.starts_at < '2026-12-07 19:00:00'
-      AND '2026-12-07 18:00:00' < datetime(b.starts_at, '+' || b.duration_minutes || ' minutes')
+      AND b.starts_at < datetime(slot.starts_at, '+' || slot.duration_minutes || ' minutes')
+      AND slot.starts_at < datetime(b.starts_at, '+' || b.duration_minutes || ' minutes')
 )
 ORDER BY c.code;
 

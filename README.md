@@ -109,9 +109,12 @@ GitHub: [QAWSADD](https://github.com/QAWSADD)
 
 [3NF, байланыстар және іске қосу нұсқаулығы](docs/database.md)
 
+**Қорғауда көрсету.** Бос компьютерді табу, PC-02-ні брондау, қабаттасқан сұранысты тоқтату және брондау күшін жойғаннан кейін орынды қайта беру. Демо деректерді SQLite жадта өңдейді.
+
 ```console
+python db/run_demo.py --booking-demo
 python db/run_demo.py
-python db/run_demo.py --query 1
+python db/run_demo.py --query 1 --start "2026-12-07 20:00" --minutes 30
 python db/run_demo.py --database diploma.db
 python db/check_database.py
 ```
